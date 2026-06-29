@@ -1,0 +1,7 @@
+target/
+.mvn/
+*.class
+*.jar
+!app.jar
+.env
+.env.*
